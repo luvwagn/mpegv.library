@@ -14,9 +14,10 @@
 #   make lha        build/mpegv.lha, for Aminet (no source: it points to
 #                   https://github.com/luvwagn/mpegv.library)
 #
-# Needs AmigaPorts' m68k-amigaos-gcc 16.2 (rc24 or later; the continuation
-# of bebbo's amiga-gcc), with libnix (-noixemul), and for the tests a
-# C compiler for this computer and amitools' vamos.
+# Needs AmigaPorts' m68k-amigaos-gcc 16.2 (rc24 or later, built and tested
+# with rc28; the continuation of bebbo's amiga-gcc), with libnix
+# (-noixemul), and for the tests a C compiler for this computer and
+# amitools' vamos.
 
 CC      = m68k-amigaos-gcc
 STRIP   = m68k-amigaos-strip
